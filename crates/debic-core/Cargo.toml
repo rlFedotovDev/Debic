@@ -1,0 +1,9 @@
+[package]
+name = "debic-core"
+version.workspace = true
+edition.workspace = true
+build = "build.rs"
+
+[lib]
+name = "debic_core"
+path = "src/lib.rs"

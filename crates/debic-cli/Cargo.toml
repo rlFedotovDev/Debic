@@ -1,0 +1,11 @@
+[package]
+name = "debic-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "debic"
+path = "src/main.rs"
+
+[dependencies]
+debic-core = { path = "../debic-core" }
